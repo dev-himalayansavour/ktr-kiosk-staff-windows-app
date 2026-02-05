@@ -94,9 +94,7 @@ Edit config.json to customize:
 
 For permanent installation, run the NSIS installer (if available).
 
-## Support
 
-Contact: support@ktr-kiosk.com
 `;
 
 fs.writeFileSync(path.join(buildDir, 'README.txt'), readme);

@@ -30,7 +30,3 @@ Edit config.json to customize:
 ## Installation
 
 For permanent installation, run the NSIS installer (if available).
-
-## Support
-
-Contact: support@ktr-kiosk.com

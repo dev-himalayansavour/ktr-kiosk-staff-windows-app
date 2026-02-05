@@ -357,8 +357,4 @@ Remove-Item -Recurse -Force node_modules
 
 Proprietary - KTR Restaurant
 
----
 
-## 📞 Support
-
-For issues or questions, contact: support@ktr-restaurant.com
