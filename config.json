@@ -1,0 +1,18 @@
+{
+    "kioskUrl": "https://ktr-kiosk-staff.netlify.app/",
+    "autoStart": true,
+    "printPort": 9100,
+    "enableKioskMode": true,
+    "chromePath": "",
+    "restartBrowserOnCrash": true,
+    "chromeArgs": [
+        "--kiosk",
+        "--kiosk-printing",
+        "--no-first-run",
+        "--disable-infobars",
+        "--disable-session-crashed-bubble",
+        "--disable-translate",
+        "--disable-features=TranslateUI",
+        "--autoplay-policy=no-user-gesture-required"
+    ]
+}

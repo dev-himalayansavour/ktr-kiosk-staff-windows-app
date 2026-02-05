@@ -1,0 +1,35 @@
+{
+  "name": "ktr-print-service",
+  "version": "1.0.0",
+  "description": "KTR Print Service with Kiosk Browser Launcher",
+  "main": "print-service.js",
+  "scripts": {
+    "start": "node print-service.js",
+    "test": "node test-print.js",
+    "build": "node build-script.js",
+    "build:installer": "makensis installer.nsi"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "jimp": "^1.6.0",
+    "node-fetch": "^3.3.2",
+    "pdf-to-printer": "^5.6.1",
+    "pdf2pic": "^3.2.0",
+    "puppeteer": "^24.36.1"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "pkg": {
+    "assets": [
+      "ktr-logo.png",
+      "config.json",
+      "kiosk-launcher.js"
+    ]
+  }
+}
